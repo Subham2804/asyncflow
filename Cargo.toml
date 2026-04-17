@@ -1,0 +1,8 @@
+[package]
+name = "asyncflow"
+version = "0.1.0"
+description = "Async execution flow analysis for Rust"
+edition = "2024"
+license = "Apache-2.0"
+
+[dependencies]
